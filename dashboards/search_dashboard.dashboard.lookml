@@ -32,18 +32,6 @@
   # ===========================================================================
   filters:
 
-  - name: Client
-    title: "Client"
-    type: field_filter
-    allow_multiple_values: false
-    required: false
-    model: medela_pacing
-    explore: medela_pacing_looker_dtable
-    listens_to_filters: []
-    field: medela_pacing_looker_dtable.client
-    ui_config:
-      display: inline
-
   - name: Account
     title: Account
     type: field_filter
@@ -52,7 +40,7 @@
     required: false
     model: medela_pacing
     explore: medela_pacing_looker_dtable
-    listens_to_filters: [Client]
+    listens_to_filters: []
     field: medela_pacing_looker_dtable.account
 
   - name: Account ID
@@ -63,7 +51,7 @@
     required: false
     model: medela_pacing
     explore: medela_pacing_looker_dtable
-    listens_to_filters: [Client, Account]
+    listens_to_filters: [Account]
     field: medela_pacing_looker_dtable.account_id
     ui_config:
       display: inline
@@ -602,7 +590,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -685,7 +672,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -746,7 +732,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -824,7 +809,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -888,7 +872,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -948,7 +931,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1014,7 +996,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Select Date Granularity: medela_pacing_looker_dtable.date_granularity
       Keyword: medela_pacing_looker_dtable.keyword
@@ -1059,7 +1040,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Select Date Granularity: medela_pacing_looker_dtable.date_granularity
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1114,7 +1094,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Select Date Granularity: medela_pacing_looker_dtable.date_granularity
       Campaign: medela_pacing_looker_dtable.campaign
@@ -1178,7 +1157,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1211,7 +1189,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1289,7 +1266,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1324,7 +1300,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Campaign: medela_pacing_looker_dtable.campaign
       Breakdown 1: medela_pacing_looker_dtable.breakdown_1_selector
@@ -1371,7 +1346,6 @@
       medela_pacing_looker_dtable.total_cost: "#1a73e8"
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Campaign: medela_pacing_looker_dtable.campaign
       Budget Line Item: medela_pacing_looker_dtable.budget_line_item
@@ -1403,7 +1377,6 @@
       medela_pacing_looker_dtable.total_cost: "#1a73e8"
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Campaign: medela_pacing_looker_dtable.campaign
       Budget Line Item: medela_pacing_looker_dtable.budget_line_item
@@ -1434,7 +1407,6 @@
     rows_font_size: 12
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Campaign: medela_pacing_looker_dtable.campaign
       Budget Line Item: medela_pacing_looker_dtable.budget_line_item
@@ -1478,7 +1450,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1508,7 +1479,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1538,7 +1508,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1568,7 +1537,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1598,7 +1566,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1628,7 +1595,6 @@
     show_comparison: true
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Date Range: medela_pacing_looker_dtable.scorecard_date_range
       Segment 1: medela_pacing_looker_dtable.segment_1
@@ -1690,7 +1656,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1791,7 +1756,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1 (WoW): medela_pacing_looker_dtable.segment_1
       Segment 2 (WoW): medela_pacing_looker_dtable.segment_2
@@ -1870,7 +1834,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1 (WoW): medela_pacing_looker_dtable.segment_1
       Segment 2 (WoW): medela_pacing_looker_dtable.segment_2
@@ -1908,7 +1871,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1 (WoW): medela_pacing_looker_dtable.segment_1
       Segment 2 (WoW): medela_pacing_looker_dtable.segment_2
@@ -1961,7 +1923,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
@@ -1994,7 +1955,6 @@
     rows_font_size: 12
     listen:
       Account: medela_pacing_looker_dtable.account
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Campaign: medela_pacing_looker_dtable.campaign
       Budget Line Item: medela_pacing_looker_dtable.budget_line_item
@@ -2029,7 +1989,6 @@
     listen:
       Account: medela_pacing_looker_dtable.account
       Date Range: medela_pacing_looker_dtable.date_date
-      Client: medela_pacing_looker_dtable.client
       Account ID: medela_pacing_looker_dtable.account_id
       Segment 1: medela_pacing_looker_dtable.segment_1
       Segment 2: medela_pacing_looker_dtable.segment_2
