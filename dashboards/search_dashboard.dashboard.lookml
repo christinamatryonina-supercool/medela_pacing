@@ -35,7 +35,6 @@
   - name: Client
     title: "Client"
     type: field_filter
-    default_value: 'Procore'
     allow_multiple_values: false
     required: false
     model: medela_pacing
